@@ -1,6 +1,6 @@
 @~/bin/claude/claude-config/CLAUDE-embedded.md
 
-# ESP-VT100
+# ESP-Terminal
 
 - Board: Sunton/Guition JC3248W535C, dasselbe wie `kangoo-display`
   (svn://svn-server/trunk/bin/claude/esp/kangoo-display). Treiberfragen zum
