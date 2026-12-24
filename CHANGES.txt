@@ -679,3 +679,16 @@ Verifikation:
   QRCode uebersetzt, -Wall -Wextra, Standard- und P3-Variante: ohne
   Warnungen. Nur -c, nicht gelinkt; nicht mit pio gebaut, nicht geflasht
   (Board verliehen).
+
+============================================================
+2026-12-24 13:24
+============================================================
+Komplett-Check eingerichtet: doc/komplett-check.md und Skill .claude/skills/komplett-check.
+
+Prompt: "übernehme die infos zum Komplett check in das Projekt. Mache das für alle meine eigenen Projekte auf GitHub"
+
+Allgemeiner Kern (Teile 0-7) aus dem Komplett-Check der Fantasy-Datenbank,
+Teil 8 fuer dieses Projekt (Host-Tests, Build beider Umgebungen, Display,
+USB-Konsole, Weboberflaeche/JSON-API, Einstellungen quer, UART/Telnet,
+Startkombinationen). Bericht kuenftig nach doc/komplett-check/.
+Verweis in CLAUDE.md. Kein Code geaendert, kein Check durchgefuehrt.

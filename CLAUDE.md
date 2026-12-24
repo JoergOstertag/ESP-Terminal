@@ -21,3 +21,6 @@
   `TODO.txt`); `vt::Emulation`-Werte stehen im NVS, nur hinten anfuegen.
 - Telnet-Client (0.7.0) nutzt das WLAN aus `src/net.cpp`; Ziel/Port im
   NVS (Konsole `telnet`, Startseite der Weboberflaeche).
+- **"Mach einen Komplett-Check"** (Nutzer, 2026-12-24): Ablauf und Umfang
+  stehen in `doc/komplett-check.md` (Skill `.claude/skills/komplett-check`) - zuerst
+  lesen, alle Teile 0-8 abarbeiten, Bericht nach `doc/komplett-check/`.
