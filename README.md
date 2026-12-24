@@ -160,7 +160,7 @@ reset                   # Terminal zuruecksetzen (wie ESC c)
 test                    # Testbild: Farben, Attribute, Linien, Umlaute
 senden ls -l            # Text + CR an die Gegenstelle senden
 tastatur                # Tastatur an die Gegenstelle (UART/Telnet), Strg-] beendet
-telnet 192.0.2.5 23   # Telnet-Ziel speichern und verbinden (Port: 23)
+telnet 192.0.2.5 23     # Telnet-Ziel speichern und verbinden (Port: 23)
 telnet verbinden        # zum gespeicherten Ziel verbinden
 telnet auto an          # beim Start und nach Abbruch selbst verbinden
 trennen                 # Telnet beenden, der UART ist wieder die Quelle

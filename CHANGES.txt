@@ -692,3 +692,21 @@ Teil 8 fuer dieses Projekt (Host-Tests, Build beider Umgebungen, Display,
 USB-Konsole, Weboberflaeche/JSON-API, Einstellungen quer, UART/Telnet,
 Startkombinationen). Bericht kuenftig nach doc/komplett-check/.
 Verweis in CLAUDE.md. Kein Code geaendert, kein Check durchgefuehrt.
+
+============================================================
+2026-12-24 14:24
+============================================================
+Interna aus dem Repository entfernt, auch aus der ganzen Historie (Force-Push).
+
+Prompt: "mach 1 und 2" (2 = die aelteren Interna durch Platzhalter ersetzen,
+auch in der Historie)
+
+Regel: kein Repository auf GitHub enthaelt Secrets oder Interna. Ersetzt
+wurden eine private Beispieladresse in README.md und src/konsole.cpp (Hilfe zu "telnet"), jetzt 192.0.2.5; in der Historie
+zusaetzlich Rechnernamen (Platzhalter rechner-a..d, svn-server) und private
+Adressen (Bereiche fuer Dokumentation, Zuordnung im internen SVN). Mit
+git-filter-repo umgeschrieben, alle Commit-Hashes sind neu.
+
+Bestehende Klone neu aufsetzen: eigene Aenderungen sichern, dann
+"git fetch origin && git reset --hard origin/main". Nicht aus einem alten
+Klon pushen - das braechte die alte Historie zurueck.
